@@ -23,4 +23,8 @@ public class ExampleInstrumentedTest {
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
         assertEquals("com.example.a10_25_calculator2", appContext.getPackageName());
     }
+
+    public void first(){
+        assertEquals(1, 1);
+    }
 }

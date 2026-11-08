@@ -4,21 +4,29 @@ from ursina import *
 from main3_menu import *
 
 # -------------------- КАБИНЕТ --------------------
-game_cab = Entity(parent=camera.ui, enabled=False)
+# Состояние
+is_light_cab2 = False
+is_door_cab2 = False
+
+# Звуки
+door_sound = Audio('door.mp3', autoplay=False)
+light_sound = Audio('light.mp3', autoplay=False, loop=True)
+
+cab_screen = Entity(parent=camera.ui)
 
 # Контейнер для изображений кабинета
-cab_views = Entity(parent=game_cab)
+cab_views = Entity(parent=cab_screen)
 
 # Кнопка включения камер(Событие в main5_cam.py)
 cam_bt = Button(
     text='КАМЕРЫ / SPACE',
-    parent=game_cab,
+    parent=cab_screen,
     position=(0, -0.43),
     scale=(0.28, 0.09),
 )
 
-# Первая сторона кабинета
-cab_im = Entity(
+# Первый кабинет
+cab0_im = Entity(
     parent=cab_views,
     model='quad',
     texture='cab0.png',
@@ -35,27 +43,38 @@ cab1_im = Entity(
     position=(camera.aspect_ratio, 0, 1)
 )
 # Свет в кабинете 1
-is_light_cab1 = False
 def click_light_cab1():
-    global is_light_cab1, cab1_l_image
-    is_light_cab1 = not is_light_cab1
-    if is_light_cab1: cab1_im.texture = cab_images["cab1l"]
-    else: cab1_im.texture = cab_images["cab1"]
+    global is_light_cab2, is_door_cab2
+    if is_door_cab2: return
+    is_light_cab2 = not is_light_cab2
+    if is_light_cab2:
+        cab1_im.texture = cab_images["cab1_l"]
+        light_sound.play()
+    else:
+        cab1_im.texture = cab_images["cab1"]
+        light_sound.stop()
 light_bt = Button(
-    text='LLLL',
+    text='',
     parent = cab1_im,
     position = (0.3, 0.15),
-    scale=(0.01, 0.02),
+    scale=0.2,
     on_click = click_light_cab1
 )
 
 # Дверь кабинета 2
+def click_door_cab2():
+    global is_door_cab2, is_light_cab2
+    if is_light_cab2: return
+    is_door_cab2 = not is_door_cab2
+    if is_door_cab2: cab1_im.texture = cab_images["cab1_d"]
+    else: cab1_im.texture = cab_images["cab1"]
+    door_sound.play()
 door_bt = Button(
-    text='DDDD',
+    text='',
     parent = cab1_im,
     position = (0.3, 0),
-    scale=0.4,
-    on_click = click_light_cab1
+    scale=0.2,
+    on_click = click_door_cab2
 )
 
 # Состояние перемещения
@@ -92,7 +111,6 @@ def cab_right():
 
         invoke(finish_cab_move, delay=0.5)
 
-
 def cab_left():
     global cab_index, cab_moving, cam_bt
 
@@ -113,10 +131,9 @@ def cab_left():
 
         invoke(finish_cab_move, delay=0.5)
 
-
 # Кнопка движения вправо
 btn_cab_right = Button(
-    parent=game_cab,
+    parent=cab_screen,
     text='▶',
     position=(camera.aspect_ratio / 2 - 0.08, 0, -2),
     scale=(0.08, 0.12),
@@ -126,7 +143,7 @@ btn_cab_right = Button(
 
 # Кнопка движения влево
 btn_cab_left = Button(
-    parent=game_cab,
+    parent=cab_screen,
     text='◀',
     position=(-camera.aspect_ratio / 2 + 0.08, 0, -2),
     scale=(0.08, 0.12),

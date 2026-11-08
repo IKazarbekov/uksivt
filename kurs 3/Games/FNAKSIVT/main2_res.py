@@ -4,7 +4,8 @@ from main_init import *
 # Текстура кабинетов
 cab_images = {
     'cab1': 'cab1.jpeg',
-    'cab1l': 'cab1_l.jpeg',
+    'cab1_l': 'cab1_l.jpeg',
+    'cab1_d': 'cab1_d.png',
 }
 
 # Текстуры камер
@@ -21,7 +22,7 @@ cam_images = {
 }
 
 # -------------------- ЗВУКИ --------------------
-cab_sound = Audio('cab.mp3', loop=True, autoplay=False, volume=1)
+cab_sound = Audio('cab.mp3', loop=True, autoplay=False, volume=0.5)
 menu_sound = Audio('menu.mp3', loop=True, autoplay=False, volume=1)
 tv_sound = Audio('tv.mp3', loop=False, autoplay=False, volume=0.3)
 
@@ -40,4 +41,3 @@ BASE_DRAIN = 0.10
 DOOR_DRAIN = 0.18
 LIGHT_DRAIN = 0.20
 CAMERA_DRAIN = 0.15
-

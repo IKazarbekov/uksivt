@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">OrderCafe</string>
+    <string name="app_title">Заказ в кафе</string>
+    <string name="hint_name">Введите имя</string>
+    <string name="sugar">Сахар</string>
+    <string name="milk">Молоко</string>
+    <string name="cream">Сливки</string>
+    <string name="order">Заказать</string>
+    <string name="not_name">Вы не ввели имя</string>
+    <string name="order_ready">Заказ готовится</string>
+    <string name="sps">Заказ готов. Спасибо</string>
+</resources>

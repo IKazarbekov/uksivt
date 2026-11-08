@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 1,
+    "Title": "\u0411\u0440\u0430\u0442",
+    "Director": "\u0410\u043B\u0435\u043A\u0441\u0435\u0439 \u0411\u0430\u043B\u0430\u0431\u0430\u043D\u043E\u0432",
+    "Year": 1997,
+    "Genre": "\u041A\u0440\u0438\u043C\u0438\u043D\u0430\u043B\u044C\u043D\u0430\u044F \u0434\u0440\u0430\u043C\u0430",
+    "Rating": 8.2,
+    "DurationMinutes": 96,
+    "IsWatched": true
+  },
+  {
+    "Id": 2,
+    "Title": "\u041B\u0435\u0432\u0438\u0430\u0444\u0430\u043D",
+    "Director": "\u0410\u043D\u0434\u0440\u0435\u0439 \u0417\u0432\u044F\u0433\u0438\u043D\u0446\u0435\u0432",
+    "Year": 2014,
+    "Genre": "\u0414\u0440\u0430\u043C\u0430",
+    "Rating": 7.6,
+    "DurationMinutes": 141,
+    "IsWatched": true
+  },
+  {
+    "Id": 3,
+    "Title": "\u0425\u043E\u043B\u043E\u043F",
+    "Director": "\u041A\u043B\u0438\u043C \u0428\u0438\u043F\u0435\u043D\u043A\u043E",
+    "Year": 2014,
+    "Genre": "\u041A\u043E\u043C\u0435\u0434\u0438\u044F",
+    "Rating": 6.8,
+    "DurationMinutes": 109,
+    "IsWatched": false
+  },
+  {
+    "Id": 4,
+    "Title": "\u0414\u0432\u0438\u0436\u0435\u043D\u0438\u0435 \u0432\u0432\u0435\u0440\u0445",
+    "Director": "\u0410\u043D\u0442\u043E\u043D \u041C\u0435\u0433\u0435\u0440\u0434\u0438\u0447\u0435\u0432",
+    "Year": 2017,
+    "Genre": "\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u0430\u044F \u0434\u0440\u0430\u043C\u0430",
+    "Rating": 7.5,
+    "DurationMinutes": 133,
+    "IsWatched": true
+  },
+  {
+    "Id": 5,
+    "Title": "\u041C\u0430\u0439\u043E\u0440 \u0413\u0440\u043E\u043C: \u0427\u0443\u043C\u043D\u043E\u0439 \u0414\u043E\u043A\u0442\u043E\u0440",
+    "Director": "\u041E\u043B\u0435\u0433 \u0422\u0440\u043E\u0444\u0438\u043C",
+    "Year": 2021,
+    "Genre": "\u0411\u043E\u0435\u0432\u0438\u043A",
+    "Rating": 6.6,
+    "DurationMinutes": 136,
+    "IsWatched": false
+  },
+  {
+    "Id": 6,
+    "Title": "\u041C\u0430\u0439\u043E\u0440 \u0413\u0440\u043E\u043C 4",
+    "Director": "\u041E\u043B\u0435\u0433 \u0422\u0440\u043E\u0444\u0438\u043C",
+    "Year": 2025,
+    "Genre": "\u0411\u043E\u0435\u0432\u0438\u043A",
+    "Rating": 6.2,
+    "DurationMinutes": 131,
+    "IsWatched": false
+  },
+  {
+    "Id": 7,
+    "Title": "string",
+    "Director": "string",
+    "Year": 0,
+    "Genre": "string",
+    "Rating": 0,
+    "DurationMinutes": 0,
+    "IsWatched": true
+  }
+]

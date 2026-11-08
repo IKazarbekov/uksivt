@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="games">
+        <item>Call of duty</item>
+        <item>ETQW</item>
+        <item>Ultra</item>
+    </string-array>
+</resources>
