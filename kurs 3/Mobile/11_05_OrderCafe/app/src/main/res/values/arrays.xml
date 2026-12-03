@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="coffee_options">
+        <item>Эспрессо</item>
+        <item>Американо</item>
+        <item>Капучино</item>
+        <item>Латте</item>
+    </string-array>
+</resources>

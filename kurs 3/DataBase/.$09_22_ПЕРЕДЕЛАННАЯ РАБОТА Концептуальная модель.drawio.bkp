@@ -1,0 +1,76 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="K5oUWDujNeB1Ns1tobsA">
+    <mxGraphModel dx="658" dy="733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пользователь" vertex="1">
+          <mxGeometry height="40" width="100" x="220" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-58" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Id" vertex="1">
+          <mxGeometry height="30" width="130" x="160" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-59" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-3" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Имя" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-60" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-4" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Фамилия" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-61" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Отчество" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-62" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Роль" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-63" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-7" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Дата рождения" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-64" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-8" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Место проживания" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-65" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-9" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Телефон" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-66" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-10" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Почта" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-67" edge="1" parent="1" source="TdRGP_sXNt6Z7HK_L-S1-11" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;" target="TdRGP_sXNt6Z7HK_L-S1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Компания" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="TdRGP_sXNt6Z7HK_L-S1-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Торговая точка" vertex="1">
+          <mxGeometry height="40" width="100" x="330" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

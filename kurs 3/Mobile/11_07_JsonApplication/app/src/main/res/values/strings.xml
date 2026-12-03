@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">11_07_JsonApplication</string>
+    <string name="age">Возраст</string>
+    <string name="student_name">Имя студента</string>
+    <string name="kurs">Курс</string>
+    <string name="group">Группа</string>
+    <string name="add">Добавить</string>
+</resources>

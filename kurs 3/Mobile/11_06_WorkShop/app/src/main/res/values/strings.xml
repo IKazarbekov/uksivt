@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">11_06_WorkShop</string>
+    <string name="app_title">Магазин</string>
+    <string name="name">Имя</string>
+    <string name="game">игра</string>
+    <string name="count">Кол-во</string>
+    <string name="picture">Картина</string>
+    <string name="map">Картой</string>
+    <string name="money">Наличка</string>
+    <string name="order">Заказ</string>
+    <string name="count_txt">Графика (%d):</string>
+
+    <string name="wait">Идёт скачивание</string>
+
+    <string name="thanks">Спасибо за скачивание</string>
+    <string name="you_name">Имя: %s</string>
+    <string name="order_name">Игра: %s, графика: %d</string>
+    <string name="method_name">Оплата: %s</string>
+    <string name="result">Итого: %d</string>
+    <string name="returned">Вернутся</string>
+
+    <string name="errorName">Вы не ввели имя</string>
+    <string name="errorMethod">Выберите способ оплаты</string>
+</resources>
